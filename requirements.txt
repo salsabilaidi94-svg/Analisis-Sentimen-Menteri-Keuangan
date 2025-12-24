@@ -1,0 +1,10 @@
+streamlit
+rich
+numpy
+pandas
+scikit-learn
+joblib
+tensorflow
+keras
+Sastrawi
+dill
